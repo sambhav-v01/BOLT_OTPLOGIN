@@ -1,0 +1,25 @@
+
+# Frontend
+otp-login-frontend/otp-login-frontend/node_modules/
+otp-login-frontend/otp-login-frontend/dist/
+otp-login-frontend/otp-login-frontend/build/
+otp-login-frontend/otp-login-frontend/.env
+otp-login-frontend/otp-login-frontend/.env.*
+
+# Backend
+otp-login-backend/otp-login-backend/target/
+otp-login-backend/otp-login-backend/.env
+otp-login-backend/otp-login-backend/.env.*
+
+
+# Local credentials - never push
+otp-login-backend/otp-login-backend/src/main/resources/application-local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
